@@ -5,9 +5,9 @@ title: "Atlas Remote: Privacy Policy"
 
 # Atlas Remote: Privacy Policy
 
-Last updated: 7 December 2026
+Last updated: 9 December 2026
 
-Atlas Remote is an app that turns your phone into a remote control for your smart TV (Android TV, Google TV, Samsung, LG, Roku or Hisense VIDAA) on your own Wi-Fi network. It does not use infrared. This policy explains what the app does with your information.
+Atlas Remote is an app that turns your phone into a remote control for your smart TV (Android TV, Google TV, Samsung, LG, Roku or Hisense VIDAA) on your own Wi-Fi network, or by infrared on phones that have an infrared emitter. This policy explains what the app does with your information.
 
 ## Summary
 
@@ -18,6 +18,8 @@ The remote control itself works only between your phone and your TV, over your l
 **Microphone.** The app asks for microphone access only when you use voice search, which is available on Android TV and Google TV. Audio is recorded only while you hold the microphone button, and it is sent directly to your TV over your local network so the TV can run the search. The app does not save the audio and does not send it to the developer, to Google AdMob or to anyone else. What the TV then does with the audio is governed by the privacy policy of your TV's maker and of Google.
 
 **Local network.** The app looks for TVs on the Wi-Fi network your phone is connected to and communicates with the TV you choose, using the remote control service built into that TV. This traffic stays on your local network. The first time, your TV may show a code to type in the app or ask you to allow the phone.
+
+**Infrared.** On a phone with an infrared emitter, the app can send the remote's buttons to your TV as infrared light, like a classic remote. Nothing is sent over a network, and Android asks for no permission.
 
 **Text you type.** Text you type in the app's keyboard is sent directly to your TV. The app does not save it.
 
@@ -40,7 +42,7 @@ Google's use of this information is governed by Google's privacy policy: <https:
 
 The app keeps the following on your phone only:
 
-- the list of TVs you have connected to (name, local IP address and network hardware address);
+- the list of TVs you have connected to (name, local IP address and network hardware address) and, for infrared, the brand and code set chosen for each TV;
 - the security key, certificate or access token that lets your TV recognise your phone after pairing, kept in the phone's secure storage;
 - your settings (colour, design, language and similar choices) and your app shortcuts.
 
