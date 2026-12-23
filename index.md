@@ -5,7 +5,7 @@ title: "Atlas Remote: Privacy Policy"
 
 # Atlas Remote: Privacy Policy
 
-Last updated: 9 December 2026
+Last updated: 23 December 2026
 
 Atlas Remote is an app that turns your phone into a remote control for your smart TV (Android TV, Google TV, Samsung, LG, Roku or Hisense VIDAA) on your own Wi-Fi network, or by infrared on phones that have an infrared emitter. This policy explains what the app does with your information.
 
@@ -25,7 +25,11 @@ The remote control itself works only between your phone and your TV, over your l
 
 ## Advertising
 
-Atlas Remote shows banner ads on the TV list and on the remote screen. Ads are provided by Google AdMob, a service of Google LLC.
+Ads in Atlas Remote are provided by Google AdMob, a service of Google LLC. The app shows:
+
+- **banner ads** on the TV list and on the remote screen;
+- **a full-screen ad**, at most once every 24 hours, when you leave the remote and return to the TV list. You can close it;
+- **an optional video ad**, only if you choose to watch it. Watching it turns off the banner and full-screen ads for 24 hours.
 
 To show ads, measure them and prevent fraud, the Google Mobile Ads SDK collects and shares with Google:
 
@@ -44,9 +48,10 @@ The app keeps the following on your phone only:
 
 - the list of TVs you have connected to (name, local IP address and network hardware address) and, for infrared, the brand and code set chosen for each TV;
 - the security key, certificate or access token that lets your TV recognise your phone after pairing, kept in the phone's secure storage;
-- your settings (colour, design, language and similar choices) and your app shortcuts.
+- your settings (colour, design, language and similar choices) and your app shortcuts;
+- a few dates and markers that limit how often ads and the review request appear, such as when the last full-screen ad was shown and when your time without ads ends.
 
-You can delete all of it at any time with **Settings → Reset app**, or by uninstalling the app.
+**Settings → Reset app** deletes your TVs, their pairing, your settings and your shortcuts. Uninstalling the app deletes everything.
 
 ## Information shared with third parties
 
